@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  /* Paleta elegante para portal de viagens - tons suaves e naturais */
+  --background: 45 25% 97%; /* Off-white quente */
+  --foreground: 30 15% 15%; /* Marrom escuro elegante */
+
+  --card: 0 0% 100%;
+  --card-foreground: 30 15% 15%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 30 15% 15%;
+
+  --primary: 158 35% 28%; /* Verde floresta elegante */
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 30 30% 92%; /* Bege suave */
+  --secondary-foreground: 30 15% 15%;
+
+  --muted: 30 15% 90%;
+  --muted-foreground: 30 10% 45%;
+
+  --accent: 25 60% 50%; /* Terracota suave */
+  --accent-foreground: 0 0% 100%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+
+  --border: 30 15% 88%;
+  --input: 30 15% 88%;
+  --ring: 158 35% 28%;
+
+  --radius: 0.75rem;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-sans), system-ui, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Utility classes */
+.text-balance {
+  text-wrap: balance;
+}
+
+.text-pretty {
+  text-wrap: pretty;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--primary) / 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary) / 0.5);
+}
